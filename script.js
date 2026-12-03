@@ -65,3 +65,30 @@ function exibirMensagem(texto, tipo) {
   mensagemStatus.textContent = texto;
   mensagemStatus.className = `mensagem ${tipo}`;
 }
+
+const botaoConcluir = document.querySelector(".botao-sucesso");
+
+
+botaoConcluir.addEventListener("click", function() {
+
+
+    const numero = document.getElementById("campo-numero").value;
+    const rua = document.getElementById("campo-logradouro").value;
+    const bairro = document.getElementById("campo-bairro").value;
+    const cidade = document.getElementById("campo-cidade").value;
+    const estado = document.getElementById("campo-estado").value;
+
+
+    if (numero === "" || rua === "" || bairro === "" || cidade === "" || estado === "") {
+        alert("Preencha todos os campos do endereço!");
+    } else {
+        alert("Cadastro realizado com sucesso!\n\n" +
+            "Endereço: " + rua +
+            "\nBairro: " + bairro +
+            "\nCidade: " + cidade +
+            "\nEstado: " + estado +
+            "\nNúmero: " + numero);
+    }
+
+
+});
